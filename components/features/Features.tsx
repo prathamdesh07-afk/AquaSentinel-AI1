@@ -91,7 +91,6 @@ community reporting, and conservation guidance into one smart platform.
           />
 
         </div>
-
       </div>
 
     </section>

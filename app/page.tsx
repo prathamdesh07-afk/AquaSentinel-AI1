@@ -1,6 +1,5 @@
 import Navbar from "@/components/layout/Navbar";
 import ActionButtons from "@/components/buttons/ActionButtons";
-import StatusCard from "@/components/home/StatusCard";
 import Features from "@/components/features/Features";
 import Stats from "@/components/dashboard/Stats";
 import Workflow from "@/components/workflow/workflow";
@@ -9,6 +8,7 @@ import Services from "@/components/services/services";
 import Solutions from "@/components/solutions/Solutions";
 import ChatDemo from "@/components/chat/ChatDemo";
 import ChatWindow from "@/components/chatui/ChatWindow";
+import AquaVision from "@/components/ai/AquaVision";
 
 export default function Home() {
   return (
@@ -52,14 +52,13 @@ export default function Home() {
             </div>
 
             {/* Right Side */}
-            <div className="flex justify-center lg:justify-end">
-              <StatusCard />
-            </div>
-
+           <div className="flex justify-center lg:justify-end">
+  <AquaVision />
+</div>
           </section>
         </div>
       </main>
-
+     
       {/* Features Section */}
       <Features />
       <Solutions/>

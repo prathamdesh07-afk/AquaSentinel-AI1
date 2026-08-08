@@ -91,7 +91,7 @@ Try asking:
 
     try {
       const response = await fetch(
-        "https://pratham8063.app.n8n.cloud/webhook/2a9186f4-6ebf-4c79-b92d-bd276e38ac01/chat",
+        "http://localhost:5678/webhook/381162f8-a91c-4e6e-ba0d-8b3956f5df0a/chat",
         {
           method: "POST",
           headers: {
